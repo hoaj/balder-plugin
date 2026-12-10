@@ -1,0 +1,16 @@
+{
+  "name": "balder",
+  "owner": {
+    "name": "hoaj"
+  },
+  "metadata": {
+    "description": "List Balder's available rental homes in Denmark."
+  },
+  "plugins": [
+    {
+      "name": "balder",
+      "source": "./",
+      "description": "List Balder's available rental homes in Denmark."
+    }
+  ]
+}

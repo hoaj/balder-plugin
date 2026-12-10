@@ -1,0 +1,9 @@
+{
+  "generatedWith": "0.35.1",
+  "maintainer": "hoaj",
+  "pluginDir": ".",
+  "tagPrefix": "v",
+  "skills": {
+    "balder": "0.35.1"
+  }
+}
