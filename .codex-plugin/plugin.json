@@ -1,7 +1,7 @@
 {
   "name": "balder",
   "description": "List Balder's available rental homes in Denmark.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "hoaj"
   },

@@ -2,7 +2,7 @@
 name: balder-feedback
 description: Files a problem with the balder plugin as a GitHub issue on hoaj/balder-plugin, after the user approves the text. Use when a balder CLI exits 3 (drift) or 1 (bug), when the plugin keeps being refused as automated traffic (exit 5 with `blocked`; a bug) or cannot do a Task the user needs (a feature request), or when the user says "report this" about it. Not for exit 2 (input), 4 (session) or other exit 5 (network).
 ---
-<!-- version: 0.1.0 -->
+<!-- version: 0.1.1 -->
 
 # balder feedback
 

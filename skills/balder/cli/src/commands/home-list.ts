@@ -5,6 +5,11 @@ import listLeases from "../operations/listLeases";
 // The status the list gives a home that can be rented now; anything else (reserved, let) is left out.
 const AVAILABLE = "Ledig";
 
+/** Contentful serves the uploaded original, some over 13 MB; its image API gives a 1600 px JPEG instead. */
+export function photoUrl(original: string): string {
+  return `${original}?w=1600&fm=jpg&q=80`;
+}
+
 export default defineCommand({
   name: "home list",
   summary:
@@ -54,7 +59,7 @@ export default defineCommand({
           description: h.apartment_text || null,
           latitude: h._geo?.lat ?? null,
           longitude: h._geo?.lng ?? null,
-          imageUrl: h.images[0] ?? null,
+          imageUrl: h.images[0] ? photoUrl(h.images[0]) : null,
         })),
     };
   },
